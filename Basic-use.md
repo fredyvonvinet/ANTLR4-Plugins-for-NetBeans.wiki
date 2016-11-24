@@ -23,7 +23,7 @@ As you have probably noticed, that directory has a subdirectory called _imports 
 * grammar files deployed in that directory are automatically excluded from code generation,
 * grammars deployed in root grammar directory or its subdirectories (imports directory included) may import grammars located in that directory.
 
-Now, you can add your ANTLR 4 grammar sources in
+Now, you can add your ANTLR 4 grammar sources.
 
 ## Creating an ANTLR 4 grammar source
 
