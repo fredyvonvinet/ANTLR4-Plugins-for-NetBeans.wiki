@@ -20,4 +20,5 @@ You should see a new node called "_Source ANTLR grammars_" in tab "_Projects_" o
 * Select the directory in "_Source ANTLR grammars_" where you want to create an ANTLR 4 grammar source. You can create subdirectories (it is highly recommended) in that directory by creating packages,
 * Click on menu "_File/New File..._" and select "_Other_" in "_Categories_" and _G4Template.g4_ in "_File Types_",
 * Or by using a contextual menu, right click on "_New_" then _G4Template.g4_
-* Select 
+
+Then modify the template for adapting it to your needs.
