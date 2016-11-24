@@ -28,4 +28,5 @@ Version 1.0 of the plugin is not available by this way. Version 1.1 and later ar
 * Select all module files and click on "_Open_" button
 
 ### plugin version 1.1 and later
-* download on your computer all .nbm file from GitHub repository adapted to your NetBeans release NetBeans 8.0.2, NetBeans 8.1 or NetBeans 8.2.
+* download on your computer all .nbm files or just the unique .zip file from GitHub repository adapted to your NetBeans release [8.0.2](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.1/NB8.0.2), [8.1](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.1/NB8.1) or [8.2](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.1/NB8.2).
+* Follow the same steps as for release 1.0
