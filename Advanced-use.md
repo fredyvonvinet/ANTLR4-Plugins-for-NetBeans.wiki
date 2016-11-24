@@ -4,19 +4,21 @@
 
 The default grammar directories are (relatively to your project directory):
 
-<ul>
-<li>"grammar" for grammars leading to code generation</li>
-<li>and "grammar/imports" for imported grammars excluded from code generation</li>
-</ul>
+* "<i>grammar</i>" for grammars leading to code generation
+* and "<i>grammar/imports</i>" for imported grammars excluded from code generation
+
+You can change these directories by changing the value of next project properties (Java properties defined in _nbproject/project.properties_ file):
+* _antlr.generator.src.dir_
+* _antlr.generator.import.dir_
 
 ### For ant-based projects
 
 The default grammar directories are (relatively to your project directory):
 
-<ul>
-<li>"src/main/antlr4" for grammars leading to code generation</li>
-<li>and "src/main/antlr4/imports" for imported grammars excluded from code generation</li>
-</ul>
+* "_src/main/antlr4_" for grammars leading to code generation
+* and "_src/main/antlr4/imports_" for imported grammars excluded from code generation
+
+These directories are the default directories for Maven ANTLR 4 plugin. Please see the documentation of that plugin in abvailable in ANTLR project for adapting your POM file to other directories.
 
 ## Disabling semantic checking
 Semantic checking may contain some bugs that lead to invalid error messages and file error badging.
