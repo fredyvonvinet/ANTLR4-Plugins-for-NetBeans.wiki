@@ -16,3 +16,8 @@ Version 1.0 of the plugin is not available by this way. Version 1.1 and later ar
 * In Search enter ANTLR
 * Select plugin
 
+## Installation through Github
+### plugins version 1.0
+* download on your computer all .nbm files located in 
+### plugin version 1.1 and later
+* download on your computer .nbm file located in
