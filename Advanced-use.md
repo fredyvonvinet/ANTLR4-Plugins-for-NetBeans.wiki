@@ -1,11 +1,21 @@
 ## Changing grammar directory
 
-the default grammar directories are (relatively to your project directory): 
+### For ant-based projects
+
+The default grammar directories are (relatively to your project directory):
+
 <ul>
-<li>for ant-based projects:
-<ul><li>"_grammar_" for grammars leading to code generation and "_grammar/imports_" for imported grammars excluded from code generation</li></ul></li>
-<li>for Maven-based projects:</li>
-<ul><li>"_src/main/antlr4_" for grammars leading to code generation and "_src/main/antlr4/imports_" for imported grammars excluded from code generation</li></ul>
+<li>"grammar" for grammars leading to code generation</li>
+<li>and "grammar/imports" for imported grammars excluded from code generation</li>
+</ul>
+
+### For ant-based projects
+
+The default grammar directories are (relatively to your project directory):
+
+<ul>
+<li>"_src/main/antlr4_" for grammars leading to code generation</li>
+<li>and "_src/main/antlr4/imports_" for imported grammars excluded from code generation</li>
 </ul>
 
 ## Disabling semantic checking
