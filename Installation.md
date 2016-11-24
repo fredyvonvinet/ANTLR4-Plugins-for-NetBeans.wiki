@@ -11,14 +11,21 @@ The plugin is available through [NetBeans Plugin Portal](http://plugins.netbeans
 ## Installation through NetBeans
 Version 1.0 of the plugin is not available by this way. Version 1.1 and later are or will be available by this way.
 * Launch NetBeans
-* Select "_Tools/Plugins_" menu
-* Select "_Availablle Plugins_" tab
+* Select menu "_Tools/Plugins_"
+* Select tab "_Availablle Plugins_"
 * In Search enter _ANTLR_
 * Select plugin
 
 ## Installation through Github
 ### plugins version 1.0
-* download on your computer all .nbm files located in .
+* download on your computer all .nbm files or just the unique .zip file from GitHub repository adapted to your NetBeans release [8.0.2](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.0/NB8.0.2), [8.1](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.0/NB8.1) or [8.2](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.0/NB8.2).
+* If you have chosen to download .zip file, unzip it on a directory of your choice
+* Launch NetBeans
+* Select "_Tools/Plugins_" menu
+* Select "_Downloaded_" tab
+* Click on "Add Plugins..." button
+* Go to the directory where you downloaded or unzipped all module files (.nbm),
+* Select all module files and click on "_Open_" button
 
 ### plugin version 1.1 and later
-* download on your computer .nbm file located in
+* download on your computer all .nbm file from GitHub repository adapted to your NetBeans release NetBeans 8.0.2, NetBeans 8.1 or NetBeans 8.2.
