@@ -1,7 +1,7 @@
 ## Disabling semantic checking
 Semantic checking may contain some bugs that lead to invalid error messages and file error badging.
 
-In that case, you can disable semantic error checking by folowing next steps:
+In that case, you can disable semantic error checking by folowing next steps (functionnality only available in release 1.1):
 
 * create on your project root a Java property (UTF-8 encoded text file) called _disable_semantic_errors.properties_
 * add in that file a Java property called _antlr.semantic.errors.files.excluded_
