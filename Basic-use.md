@@ -15,10 +15,20 @@ An output window dedicated for ANTLR plugin should open showing different tasks 
 
 You should see a new node called "_Source ANTLR grammars_" in tab "_Projects_" of NetBeans explorer. As soon as you build your project another one called "_Generated Sources (antlr4)_" (on ant-based project with plugin release 1.0, it is called "_Generated Sources (antlr)_" for project deployed with plugin 1.1 it is systematically called "_Generated Sources (antlr4)_" whatever build tool you have chosen).
 
+The node "_Source ANTLR grammars_" in tab "_Projects_" is associated to a new source directory that you can see in tab "_Files_" of NetBeans explorer. This directory is not the same for ant-based and Maven-based projects:
+* For ant-based projects, it is _grammar_,
+* For Maven-based projects it is _src/main/antlr4_
+
+As you have probably noticed, that directory has a subdirectory called _imports _that has two characteristics:
+* grammar files deployed in that directory are automatically excluded from code generation,
+* grammars deployed in root grammar directory or its subdirectories (imports directory included) may import grammars located in that directory.
+
+Now, you can add your ANTLR 4 grammar sources in
+
 ## Creating an ANTLR 4 grammar source
 
 * Select the directory in "_Source ANTLR grammars_" where you want to create an ANTLR 4 grammar source. You can create subdirectories (it is highly recommended) in that directory by creating packages,
 * Click on menu "_File/New File..._" and select "_Other_" in "_Categories_" and _G4Template.g4_ in "_File Types_",
 * Or by using a contextual menu, right click on "_New_" then _G4Template.g4_
 
-Then modify the template for adapting it to your needs.
+Then modify the template for adapting it to your needs. If you located your grammar file in a package, then add to your grammar an _@header_ action block for declaring the Java package of your generated parser / lexer.
