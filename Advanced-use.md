@@ -14,8 +14,8 @@ The default grammar directories are (relatively to your project directory):
 The default grammar directories are (relatively to your project directory):
 
 <ul>
-<li>"_src/main/antlr4_" for grammars leading to code generation</li>
-<li>and "_src/main/antlr4/imports_" for imported grammars excluded from code generation</li>
+<li>"src/main/antlr4" for grammars leading to code generation</li>
+<li>and "src/main/antlr4/imports" for imported grammars excluded from code generation</li>
 </ul>
 
 ## Disabling semantic checking
