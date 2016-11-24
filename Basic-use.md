@@ -13,5 +13,11 @@ For enabling your NetBeans project to become an ANTLR-aware project, you need to
 
 An output window dedicated for ANTLR plugin should open showing different tasks done with success (or not if your project does not fulfill project requirements).
 
+You should see a new node called "_Source ANTLR grammars_" in tab "_Projects_" of NetBeans explorer. As soon as you build your project another one called "_Generated Sources (antlr4)_" (on ant-based project with plugin release 1.0, it is called "_Generated Sources (antlr)_" for project deployed with plugin 1.1 it is systematically called "_Generated Sources (antlr4)_" whatever build tool you have chosen).
+
 ## Creating an ANTLR 4 grammar source
 
+* Select the directory in "_Source ANTLR grammars_" where you want to create an ANTLR 4 grammar source. You can create subdirectories (it is highly recommended) in that directory by creating packages,
+* Click on menu "_File/New File..._" and select "_Other_" in "_Categories_" and _G4Template.g4_ in "_File Types_",
+* Or by using a contextual menu, right click on "_New_" then _G4Template.g4_
+* Select 
