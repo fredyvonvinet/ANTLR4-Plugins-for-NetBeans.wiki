@@ -18,7 +18,7 @@ Version 1.0 of the plugin is not available by this way. Version 1.1 and later ar
 
 ## Installation through Github
 ### plugins version 1.0
-* download on your computer all .nbm files or just the unique .zip file from GitHub repository adapted to your NetBeans release [8.0.2](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.0/NB8.0.2), [8.1](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.0/NB8.1) or [8.2](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.0/NB8.2).
+* download from GitHub repository on your computer all .nbm files or just the unique .zip file adapted to your NetBeans release [8.0.2](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.0/NB8.0.2), [8.1](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.0/NB8.1) or [8.2](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.0/NB8.2).
 * If you have chosen to download .zip file, unzip it on a directory of your choice
 * Launch NetBeans
 * Select "_Tools/Plugins_" menu
@@ -28,5 +28,5 @@ Version 1.0 of the plugin is not available by this way. Version 1.1 and later ar
 * Select all module files and click on "_Open_" button
 
 ### plugin version 1.1 and later
-* download on your computer all .nbm files or just the unique .zip file from GitHub repository adapted to your NetBeans release [8.0.2](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.1/NB8.0.2), [8.1](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.1/NB8.1) or [8.2](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.1/NB8.2).
+* download from GitHub repository on your computer the .nbm file adapted to your NetBeans release [8.0.2](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.1/NB8.0.2), [8.1](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.1/NB8.1) or [8.2](https://github.com/fredyvonvinet/ANTLR4-Plugins-for-NetBeans/tree/master/nbm/1.1/NB8.2).
 * Follow the same steps as for release 1.0
