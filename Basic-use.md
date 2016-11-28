@@ -11,7 +11,7 @@ For enabling your NetBeans project to become an ANTLR-aware project, you need to
 * Select the root node of your project (in tab "_Projects_") or your project root directory (in tab "_Files_")
 * Click on menu "File/Add ANTLR support to project".
 
-An output window dedicated for ANTLR plugin should open showing different tasks done with success (or not if your project does not fulfill project requirements).
+An output window dedicated for ANTLR plugin should open showing different tasks done with success (or not if your project does not fulfill project requirements):
 
 * [ANTLR Support Deployment Report for plugins v1.0 and ant-based project](../blob/master/images/1.0/ant/ANTLRSupportDeploymentReport.png)
 
