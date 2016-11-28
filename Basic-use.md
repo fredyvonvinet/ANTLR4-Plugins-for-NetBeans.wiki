@@ -27,7 +27,7 @@ The node "_Source ANTLR grammars_" in tab "_Projects_" is associated to a new so
 
 As you have probably noticed, that directory has a sub-directory called _**imports**_ that has two characteristics:
 * grammar files deployed in that directory are automatically excluded from code generation,
-* grammars deployed in root grammar directory or its sub-directories (imports directory included) may import grammars located in that directory.
+* grammars deployed in root grammar directory or its sub-directories (imports directory included) may import grammar or token files located in that directory.
 
 Now, you can add your ANTLR 4 grammar sources.
 
