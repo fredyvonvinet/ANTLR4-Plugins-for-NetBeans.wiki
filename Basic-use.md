@@ -1,6 +1,6 @@
 ## Project requirements
 
-The current plugin supports ant-based and Maven-based Java Standard Edition projects. If you need to use an ANTLR-based parser / lexer in a Java Enterprise Edition project or in a NetBeans module project, create a Java Standard Edition library project (based on ant or Maven) where you will add support for ANTLR, and add a dependence to that new project in your primary project.
+The current plugin supports ant-based and Maven-based Java Standard Edition projects. If you need to use an ANTLR-based parser / lexer in a _Java Enterprise Edition_ project or in a _NetBeans_ module project, create a _Java Standard Edition_ library project (based on ant or Maven) where you will add support for ANTLR, and add a dependence to that new project in your primary project.
 
 ## Resource deployment
 
