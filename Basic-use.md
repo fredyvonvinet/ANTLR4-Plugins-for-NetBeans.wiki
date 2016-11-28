@@ -21,6 +21,10 @@ An output window dedicated for ANTLR plugin should open showing different tasks 
 
 You should see a new node called "_Source ANTLR grammars_" in tab "_Projects_" of NetBeans explorer. As soon as you build your project another one called "_Generated Sources (antlr4)_" (on ant-based project with plugin release 1.0, it is called "_Generated Sources (antlr)_" for project deployed with plugin 1.1 it is systematically called "_Generated Sources (antlr4)_" whatever build tool you have chosen).
 
+* [Project structure for an ant-based project](../blob/master/images/1.1/ant/ProjectStructure.png)
+
+* [Project structure for an Maven-based project](../blob/master/images/1.1/maven/ProjectStructure.png)
+
 The node "_Source ANTLR grammars_" in tab "_Projects_" is associated to a new source directory that you can see in tab "_Files_" of NetBeans explorer. This directory is not the same for ant-based and Maven-based projects:
 * For ant-based projects, it is _**grammar**_,
 * For Maven-based projects it is _**src/main/antlr4**_
