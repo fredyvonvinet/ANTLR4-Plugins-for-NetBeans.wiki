@@ -39,10 +39,15 @@ Now, you can add your ANTLR 4 grammar sources.
 * Enter the name of your grammar,
 * Click on _Finish_ Button.
 
-Then modify the template for adapting it to your needs. If you located your grammar file in a package, then add to your grammar an _@header_ action block for declaring the Java package of your generated parser / lexer:
+Then modify the template for adapting it to your needs. You should an error badge in your editor telling your grammar name must be equal to its file name. Correct the grammar statement and the error badge should disappear.
 
-<font color="blue">grammar</font> <font color="red">MyGrammar</font>;
-@header {`
-package org.myorganization.mypackage;`
+If you located your grammar file in a package, then add to your grammar an _@header_ action block for declaring the Java package of your generated parser / lexer:
+
+```
+grammar MyGrammar;
+@header {
+package org.myorganization.mypackage;
 }
+```
 
+It is important for enabling ANTLR plugin to find imported token files
