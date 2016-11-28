@@ -60,13 +60,13 @@ Each time you want to define a package for your generated code, place the corres
 
 ## Importing a grammar file and navigation
 
-An imported grammar file must be located in the same directory has the grammar importing it or in ANTLR _imports_ directory.
+An imported grammar file must be located in the same directory as the grammar importing it or in ANTLR _imports_ directory.
 
 If the imported grammar cannot be found, an error badge is raised. Otherwise, you should be able to navigate from your grammar to the imported grammar by pressing _Ctrl_ and clicking on the imported grammar name. In the same way, you can navigate from a token reference, fragment reference or a parser rule reference to its definition even if this one is located in another file.
 
 ## Importing a token file and navigation
 
-An imported token file must be located in the same directory has the grammar importing it or in destination directory or in ANTLR _imports_ directory.
+An imported token file must be located in the same directory as the grammar importing it or in destination directory or in ANTLR _imports_ directory.
 
 If your token file is hand written, place it in the same directory as grammars that import it or in _ANTLR imports_ directory.
 
@@ -94,7 +94,12 @@ import org.myorganization.myotherpackage.MyParserClass;
 
 options {
     superClass=MyParserClass; // other possibility : superClass=org.myorganization.myotherpackage.MyParserClass;
-    tokenLabelType=MyTokenClass; // other possibility : superClass=org.myorganization.myotherpackage.MyTokenClass;
+    TokenLabelType=MyTokenClass; // other possibility : TokenLabelType=org.myorganization.myotherpackage.MyTokenClass;
 }
 ```
 
+You can easily navigate to that class by pressing _Ctrl_ and clicking on its name.
+
+## Building project
+
+ANTLR code generation is completely integrated into standard NetBeans build process whether ant-based or Maven-based. So you just have to select your project and click on _Build_ button.
