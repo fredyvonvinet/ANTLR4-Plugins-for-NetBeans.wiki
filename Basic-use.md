@@ -25,7 +25,7 @@ The node "_Source ANTLR grammars_" in tab "_Projects_" is associated to a new so
 * For ant-based projects, it is _**grammar**_,
 * For Maven-based projects it is _**src/main/antlr4**_
 
-As you have probably noticed, that directory has a sub-directory called _imports_ that has two characteristics:
+As you have probably noticed, that directory has a sub-directory called _**imports**_ that has two characteristics:
 * grammar files deployed in that directory are automatically excluded from code generation,
 * grammars deployed in root grammar directory or its sub-directories (imports directory included) may import grammars located in that directory.
 
