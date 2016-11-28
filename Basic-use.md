@@ -37,7 +37,7 @@ Now, you can add your ANTLR 4 grammar sources.
 * Click on menu "_File/New File..._" and select "_Other_" in "_Categories_" and _G4Template.g4_ in "_File Types_",
 * Or by using a contextual menu, right click on "_New_" then select "_Other_" in "_Categories_" and _G4Template.g4_ in "_File Types_". On next use of the contextual menu, _G4Template.g4_ will appear directly at root options,
 * Enter the name of your grammar,
-* Click on _Finish _Button.
+* Click on _Finish_ Button.
 
 Then modify the template for adapting it to your needs. If you located your grammar file in a package, then add to your grammar an _@header_ action block for declaring the Java package of your generated parser / lexer:
 
