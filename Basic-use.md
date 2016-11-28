@@ -9,7 +9,9 @@ For enabling your NetBeans project to become an ANTLR-aware project, you need to
 * Launch NetBeans,
 * Open the project you want to become ANTLR-aware,
 * Select the root node of your project (in tab "_Projects_") or your project root directory (in tab "_Files_")
-* Click on menu "File/Add ANTLR support to project"
+* Click on menu "File/Add ANTLR support to project".
+
+
 
 An output window dedicated for ANTLR plugin should open showing different tasks done with success (or not if your project does not fulfill project requirements).
 
@@ -29,6 +31,14 @@ Now, you can add your ANTLR 4 grammar sources.
 
 * Select the directory in "_Source ANTLR grammars_" where you want to create an ANTLR 4 grammar source. You can create sub-directories (it is highly recommended) in that directory by creating packages,
 * Click on menu "_File/New File..._" and select "_Other_" in "_Categories_" and _G4Template.g4_ in "_File Types_",
-* Or by using a contextual menu, right click on "_New_" then _G4Template.g4_
+* Or by using a contextual menu, right click on "_New_" then select "_Other_" in "_Categories_" and _G4Template.g4_ in "_File Types_". On next use of the contextual menu, _G4Template.g4_ will appear directly at root options,
+* Enter the name of your grammar,
+* Click on _Finish _Button.
 
-Then modify the template for adapting it to your needs. If you located your grammar file in a package, then add to your grammar an _@header_ action block for declaring the Java package of your generated parser / lexer.
+Then modify the template for adapting it to your needs. If you located your grammar file in a package, then add to your grammar an _@header_ action block for declaring the Java package of your generated parser / lexer:
+
+<font color="blue">grammar</font> <font color="red">MyGrammar</font>;
+@header {`
+package org.myorganization.mypackage;`
+}
+
