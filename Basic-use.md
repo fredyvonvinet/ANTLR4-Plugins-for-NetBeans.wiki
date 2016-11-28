@@ -11,11 +11,11 @@ For enabling your NetBeans project to become an ANTLR-aware project, you need to
 * Select the root node of your project (in tab "_Projects_") or your project root directory (in tab "_Files_")
 * Click on menu "File/Add ANTLR support to project".
 
+An output window dedicated for ANTLR plugin should open showing different tasks done with success (or not if your project does not fulfill project requirements).
+
 [ANTLR Support Deployment Report for plugins v1.0 and ant-based project](../blob/master/images/1.0/ant/ANTLRSupportDeploymentReport.png)
 
 [ANTLR Support Deployment Report for plugin v1.1 and ant-based project](../blob/master/images/1.1/ant/ANTLRSupportDeploymentReport.png)
-
-An output window dedicated for ANTLR plugin should open showing different tasks done with success (or not if your project does not fulfill project requirements).
 
 You should see a new node called "_Source ANTLR grammars_" in tab "_Projects_" of NetBeans explorer. As soon as you build your project another one called "_Generated Sources (antlr4)_" (on ant-based project with plugin release 1.0, it is called "_Generated Sources (antlr)_" for project deployed with plugin 1.1 it is systematically called "_Generated Sources (antlr4)_" whatever build tool you have chosen).
 
