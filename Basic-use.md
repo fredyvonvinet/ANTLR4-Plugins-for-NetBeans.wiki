@@ -81,5 +81,20 @@ In an ANTLR grammar, you can reference a Java class by defining :
 * a _superClass_ statement in an _options_ block,
 * a _tokenLabelType_ statement in an _options_ block.
 
-You can define the package of these class by defining it in the class name or by adding a Java import statement in a@header action block :
+You can define the package of these class by defining it in the class name or by adding a Java import statement in a _@header_ action block :
+
+```
+grammar MyGrammar;
+
+@header {
+package org.myorganization.mypackage;
+import org.myorganization.myotherpackage.MyTokenClass;
+import org.myorganization.myotherpackage.MyParserClass;
+}
+
+options {
+    superClass=MyParserClass; // other possibility : superClass=org.myorganization.myotherpackage.MyParserClass;
+    tokenLabelType=MyTokenClass; // other possibility : superClass=org.myorganization.myotherpackage.MyTokenClass;
+}
+```
 
