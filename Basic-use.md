@@ -19,15 +19,15 @@ The node "_Source ANTLR grammars_" in tab "_Projects_" is associated to a new so
 * For ant-based projects, it is _grammar_,
 * For Maven-based projects it is _src/main/antlr4_
 
-As you have probably noticed, that directory has a subdirectory called _imports _that has two characteristics:
+As you have probably noticed, that directory has a sub-directory called _imports_ that has two characteristics:
 * grammar files deployed in that directory are automatically excluded from code generation,
-* grammars deployed in root grammar directory or its subdirectories (imports directory included) may import grammars located in that directory.
+* grammars deployed in root grammar directory or its sub-directories (imports directory included) may import grammars located in that directory.
 
 Now, you can add your ANTLR 4 grammar sources.
 
 ## Creating an ANTLR 4 grammar source
 
-* Select the directory in "_Source ANTLR grammars_" where you want to create an ANTLR 4 grammar source. You can create subdirectories (it is highly recommended) in that directory by creating packages,
+* Select the directory in "_Source ANTLR grammars_" where you want to create an ANTLR 4 grammar source. You can create sub-directories (it is highly recommended) in that directory by creating packages,
 * Click on menu "_File/New File..._" and select "_Other_" in "_Categories_" and _G4Template.g4_ in "_File Types_",
 * Or by using a contextual menu, right click on "_New_" then _G4Template.g4_
 
