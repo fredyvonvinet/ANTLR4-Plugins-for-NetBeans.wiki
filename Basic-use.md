@@ -45,6 +45,8 @@ Now, you can add your ANTLR 4 grammar sources.
 
 Then modify the template for adapting it to your needs. You should an error badge in your editor telling your grammar name must be equal to its file name. Correct the grammar statement and the error badge should disappear.
 
+### ant-based project
+
 If you located your grammar file in a sub-directory, then add to your grammar an _@header_ action block for declaring the Java package of your generated parser / lexer:
 
 ```
@@ -57,6 +59,10 @@ package org.myorganization.mypackage;
 It is important for enabling Java compiler to manage properly its work.
 
 Each time you want to define a package for your generated code, place the corresponding grammar in a sub directory structure following the Java package structure (in NetBeans the simplest way to do it is to create a package on "_Source ANTLR grammars_" in "_Projects_" tab). Otherwise, NetBeans will not able to find generated token files in each grammar file that uses them (leading to an error badge on _tokenVocab_ statement and an error badge for each token reference referencing a token defined in your imported token file).
+
+### Maven-based project
+
+When your grammar is located in a sub-directory, ANTLR plugin for Maven automatically adds a -package option when it calls ANTLR Tool code generator. So you just have to place your grammar in a sub-directory. You do not need to add a Java package statement in your grammar. In fact, if you do it, you wil have two Java package statements in your generated Java code.
 
 ## Importing a grammar file and navigation
 
