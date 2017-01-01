@@ -11,7 +11,7 @@ You can change these directories by changing the value of next project propertie
 * _antlr.generator.src.dir_
 * _antlr.generator.import.dir_
 
-### For ant-based projects
+### For Maven-based projects
 
 The default grammar directories are (relatively to your project directory):
 
