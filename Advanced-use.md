@@ -20,6 +20,8 @@ The default grammar directories are (relatively to your project directory):
 
 These directories are the default directories for Maven ANTLR 4 plugin. Please see the documentation of that plugin in abvailable in ANTLR project for adapting your POM file to other directories.
 
+But it is highly recommended not to do it or hyperlinks will not be functional (ANTLR grammar location is currently hard-coded for default directory).
+
 ## Disabling semantic checking
 Semantic checking may contain some bugs that lead to invalid error messages and file error badging.
 
