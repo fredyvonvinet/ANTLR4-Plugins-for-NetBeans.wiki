@@ -18,14 +18,14 @@ The default grammar directories are (relatively to your project directory):
 * "_src/main/antlr4_" for grammars leading to code generation
 * and "_src/main/antlr4/imports_" for imported grammars excluded from code generation
 
-These directories are the default directories for Maven ANTLR 4 plugin. Please see the documentation of that plugin in abvailable in ANTLR project for adapting your POM file to other directories.
+These directories are the default directories for Maven ANTLR 4 plugin. Please see the documentation of that plugin in available in ANTLR project for adapting your POM file to other directories.
 
 But it is highly recommended not to do it or hyperlinks will not be functional (ANTLR grammar location is currently hard-coded for default directory).
 
 ## Disabling semantic checking
 Semantic checking may contain some bugs that lead to invalid error messages and file error badging.
 
-In that case, you can disable semantic error checking by folowing next steps (functionnality only available in release 1.1 and later):
+In that case, you can disable semantic error checking by following next steps (functionality only available in release 1.1 and later):
 
 * create on your project root a Java property (UTF-8 encoded text file) called _disable_semantic_errors.properties_
 * add in that file a Java property called _antlr.semantic.errors.files.excluded_
