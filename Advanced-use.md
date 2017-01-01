@@ -27,7 +27,7 @@ Semantic checking may contain some bugs that lead to invalid error messages and 
 
 In that case, you can disable semantic error checking by following next steps (functionality only available in release 1.1 and later):
 
-* create on your project root a Java property (UTF-8 encoded text file) called _disable_semantic_errors.properties_
+* create on your project root a Java property file (UTF-8 encoded text file) called _disable_semantic_errors.properties_
 * add in that file a Java property called _antlr.semantic.errors.files.excluded_
 * Define in that property the list (comma-separated list) of file paths (relative to your grammar directory defined by project property _antlr.generator.src.dir_) you want to exclude from semantic checking
 
